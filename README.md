@@ -1,2 +1,3 @@
-# next-blockchain-dapp-hee9
+# Next Blockchain Dapp Hee9
+
 A repository to test GitHub automation for issue management.
